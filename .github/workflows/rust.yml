@@ -19,7 +19,13 @@ jobs:
       uses: arduino/setup-protoc@v3
       with:
         version: "32.1" 
-    - uses: actions/checkout@v4
+    
+    - name: Checkout repository
+      uses: actions/checkout@v4
+    
+    - name: Checkout submodules
+      uses: textbook/git-checkout-submodule-action@master
+        
     - name: Build
       run: cargo build --verbose
     - name: Run tests
