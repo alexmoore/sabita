@@ -1,0 +1,33 @@
+[[bin]]
+name = "sabita-pb"
+path = "src/main.rs"
+
+[build-dependencies.protobuf-codegen]
+package = "protobuf-codegen"
+version = "4.32.1-release"
+
+[build-dependencies.protobuf_well_known_types]
+package = "protobuf-well-known-types"
+version = "4.32.1-release"
+
+[dependencies.protobuf]
+package = "protobuf"
+version = "4.32.1-release"
+
+[dependencies.protobuf_well_known_types]
+package = "protobuf-well-known-types"
+version = "4.32.1-release"
+
+[package]
+autobenches = false
+autobins = false
+autoexamples = false
+autolib = false
+autotests = false
+build = "build.rs"
+description = "Sabita Protocol Buffers Lib"
+edition = "2024"
+license = "MIT"
+name = "sabita-pb"
+readme = "README.md"
+version = "0.1.0"
